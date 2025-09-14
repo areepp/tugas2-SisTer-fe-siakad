@@ -11,6 +11,7 @@
         <a href="/dosen" class="text-gray-600 hover:text-indigo-600">Dosen</a>
         <a href="/matakuliah" class="text-gray-600 hover:text-indigo-600">Mata Kuliah</a>
         <a href="/kuliah" class="text-gray-600 hover:text-indigo-600">Perkuliahan</a>
+        <a href="/pengumuman" class="text-gray-600 hover:text-blue-500 ml-3 border-l pl-3">Pengumuman</a>
       </div>
     </div>
   </nav>
